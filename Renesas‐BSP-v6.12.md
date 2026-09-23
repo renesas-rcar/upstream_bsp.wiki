@@ -135,7 +135,7 @@
 <tr>
 <td>24</td>
 <td>SCIF/HSCIF</td>
-<td>NT</td>
+<td>OK</td>
 </tr>
 <tr>
 <td>25</td>
@@ -189,16 +189,15 @@
 </tr>
 </table>
 
-Total/OK/NG/NT - 34/27/3/4
+Total/OK/NG/NT - 34/28/3/3
 
 **Note:**
 
 * CMEM, Display, VSPM are out-tree drivers, Image must be built by Yocto Project
 * MP-PHY: This module is covered by module USB
-* 4 NT cases relating to:
+* 3 NT cases relating to:
   * PCIe6, Video Capture driver: Lack of test device, test results will be appended later
   * CPU Frequency driver: Due to limitation in Linux-SCP communication, this driver is not supported
-  * SCIF/HSCIF: No test specification, test results will be appended later
 
 **Issues:**
 
